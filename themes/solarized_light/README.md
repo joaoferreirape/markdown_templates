@@ -11,7 +11,22 @@ license: "MIT"
 version: "1.0"
 ---
 
+<div id="cover" class="cover">
+    <h1>Estilização CSS para produção de documentos Markdown</h1>
+    <span>Prof. João Ferreira</span>
+</div>
+
+<div class="page-break"></div>
+
 # 1. Título Principal
+
+<!-- Inserção do estilo -->
+<link rel="stylesheet" href="solarized_light.css">
+
+<style>
+    /* Configurações adicionais */
+    /* O que for inserido aqui irá sobrescrever as configurações do tema */
+</style>
 
 Este modelo foi criado utilizando o tema Solarized Light, que é conhecido por sua paleta de cores suave e legível, ideal para leitura prolongada. Ele é especialmente útil para documentos técnicos, como manuais, guias de estudo e relatórios, onde a clareza e a organização são essenciais.
 
@@ -25,14 +40,6 @@ As extensões utilizadas para a edição deste documento incluem:
 - Markdown PDF: Permite exportar documentos Markdown para PDF, mantendo a formatação e o estilo definidos no tema Solarized Light, garantindo que o documento final seja visualmente consistente e profissional.
 
 O sumário abaixo é gerado automaticamente a partir dos títulos presentes no documento. Ele é atualizado toda vez que o documento é salvo, garantindo que as seções estejam sempre organizadas e acessíveis.
-
-<!-- Inserção do estilo -->
-<link rel="stylesheet" href="https://raw.githubusercontent.com/joaoferreirape/markdown_templates/refs/heads/main/themes/solarized_light/solarized_light.css">
-
-<style>
-    /* Configurações adicionais */
-    /* O que for inserido aqui irá sobrescrever as configurações do tema */
-</style>
 
 ## 1.1. Sumário
 
