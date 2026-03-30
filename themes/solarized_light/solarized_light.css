@@ -1,0 +1,252 @@
+:root {
+    /* ===== DEFINIÇÃO DE CORES ===== */
+    /* Dark: Background */
+    --color-bg-dark-base03: #002b36;
+    /* Dark: Background highlights */
+    --color-bg-dark-base02: #073642;
+    /* Dark: Comments / secondary content | Light: Optional emphasized content */
+    --color-content-base01: #586e75;
+    /* Light: Body text / Default / Primary content */
+    --color-content-base00: #657b83;
+    /* Dark: Body text / default / Primary content */
+    --color-content-base0: #839496;
+    /* Dark: Optional emphasized content | Light: Comments / Secondary content */
+    --color-content-base1: #93a1a1;
+    /* Light: Background highlights */
+    --color-bg-light-base2: #eee8d5;
+    /* Light: Background */
+    --color-bg-light-base3: #fdf6e3;
+    /* Cores base */
+    --color-accent-yellow: #b58900;
+    --color-accent-orange: #cb4b16;
+    --color-accent-red: #dc322f;
+    --color-accent-magenta: #d33682;
+    --color-accent-violet: #6c71c4;
+    --color-accent-blue: #268bd2;
+    --color-accent-cyan: #2aa198;
+    --color-accent-green: #859900;
+    /* Aqui configuro as cores em variáveis de uso geral */
+    --cor-background: white;
+    --cor-background-light: var(--color-bg-light-base3);
+    --cor-background-highlights: var(--color-bg-light-base2);
+    --cor-primary-body-text: var(--color-content-base00);
+    --cor-emphasized-content: var(--color-content-base01);
+    --cor-secondary-comments: var(--color-content-base1);
+}
+
+/* Configurações de Página para o PDF */
+@page {
+    margin-bottom: 1.5cm;
+    /* margin-left: 1.0cm; */
+    /* margin-right: 1.0cm; */
+    margin-top: 1.5cm;
+    size: A4 landscape;
+}
+
+@media print {
+    @page {
+        margin-bottom: 1.5cm;
+        /* margin-left: 1.0cm; */
+        /* margin-right: 1.0cm; */
+        margin-top: 1.5cm;
+        size: A4 landscape;
+    }
+
+    h1 {
+        page-break-before: always;
+    }
+}
+
+body {
+    background: var(--cor-background);
+    color: var(--cor-primary-body-text);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14pt;
+    line-height: 1.6;
+    /* margin: auto; */
+    /* max-width: 900px; */
+    /* padding: 10px; */
+    text-align: justify;
+}
+
+a {
+    color: var(--color-accent-blue);
+    text-decoration: none;
+}
+
+h1+ul,
+h2+ul {
+    background: var(--cor-background-light);
+    border-radius: 8px;
+    border: 1px solid var(--cor-emphasized-content);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    font-family: "Courier New";
+    font-style: italic;
+    padding: 24px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--cor-emphasized-content);
+}
+
+h2,
+h3 {
+    page-break-after: avoid;
+}
+
+h1 {
+    border-bottom: 1px solid var(--cor-emphasized-content);
+    padding-bottom: 5px;
+    page-break-after: avoid;
+    page-break-before: always;
+}
+
+img {
+    border-radius: 8px;
+    border: 1px solid var(--cor-emphasized-content);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    width: 100%;
+}
+
+img+em {
+    display: block;
+    text-align: center;
+    font-size: small;
+    color: var(--cor-secondary-comments);
+    margin-top: 10px;
+}
+
+p,
+li,
+td {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* ===== CAIXAS DE DESTAQUE ===== */
+.note {
+    background: var(--cor-background-highlights);
+    border-left: 5px solid var(--cor-emphasized-content);
+    margin: 15px 0;
+    padding: 10px;
+}
+
+/* ===== CAIXAS DE DESTAQUE ===== */
+.warning {
+    background: var(--cor-background-highlights);
+    border-left: 5px solid var(--color-accent-red);
+    margin: 15px 0;
+    padding: 10px;
+}
+
+/* ===== CAIXAS DE DESTAQUE ===== */
+.tip {
+    background: var(--cor-background-highlights);
+    border-left: 5px solid var(--color-accent-green);
+    margin: 15px 0;
+    padding: 10px;
+}
+
+/* ===== CAIXAS DE DESTAQUE ===== */
+blockquote {
+    background: var(--cor-background-highlights);
+    border-left: 5px solid var(--cor-emphasized-content);
+    color: var(--cor-emphasized-content);
+    font-style: italic;
+    margin: 15px 0;
+    padding: 10px;
+}
+
+/* ===== CÓDIGO FONTE ===== */
+code {
+    font-family: monospace;
+    font-size: 14pt;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* ===== CÓDIGO FONTE ===== */
+pre {
+    background: var(--cor-background-light);
+    border-left: 5px solid var(--color-accent-blue);
+    border-radius: 8px;
+    border: 1px solid var(--cor-emphasized-content);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    color: var(--cor-secondary-comments);
+    font-family: monospace;
+    font-size: 14pt;
+    overflow-x: auto;
+    padding: 15px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* ===== TABELAS ===== */
+table {
+    border-collapse: collapse;
+    border-radius: 8px;
+    border: 1px solid var(--cor-emphasized-content);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    margin-top: 10px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* ===== TABELAS ===== */
+table th,
+table td {
+    padding: 8px;
+}
+
+/* ===== TABELAS ===== */
+table tr td {
+    border: 1px solid var(--cor-emphasized-content);
+}
+
+/* ===== TABELAS ===== */
+table thead tr th {
+    background-color: var(--cor-emphasized-content);
+    border: 1px solid var(--cor-emphasized-content);
+    color: white;
+    font-weight: bold;
+    text-align: center !important;
+    text-transform: uppercase;
+}
+
+/* ===== TABELAS ===== */
+table tr:nth-child(odd) {
+    background-color: var(--cor-background-light);
+}
+
+/* ===== TABELAS ===== */
+table tr:nth-child(even) {
+    background-color: white;
+}
+
+/* ===== RODAPÉ DO PROFESSOR ===== */
+.professor-footer {
+    border-top: 1px solid var(--cor-emphasized-content);
+    color: var(--cor-primary-body-text);
+    font-size: x-small;
+    font-style: italic;
+    margin-top: 50px;
+    padding-top: 10px;
+    text-align: right;
+}
+
+/* ===== RODAPÉ DO PROFESSOR ===== */
+.professor-footer a {
+    color: var(--cor-primary-body-text);
+    text-decoration: none;
+}
+
+/* ===== CLASSE PARA QUEBRA DE PÁGINA ===== */
+.page-break {
+    page-break-after: always;
+}
